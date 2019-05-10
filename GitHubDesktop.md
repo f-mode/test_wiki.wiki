@@ -1,0 +1,33 @@
+# GitHub Desktop の環境設定
+このページではGitHubでリポジトリ管理を行う、GitHub Desktopのインストールと、Giganticリポジトリのクローン作成について説明します。
+***
+### 前提条件(おことわり)
+このページ内で説明しているリポジトリのクローン先ですが、【**C:\GitHub\GiganticMinecraft\Gigantic**】を想定して説明しています。ローカルPC環境でのソースコードを保存する場所になりますので、別のフォルダを指定しても問題ありません。
+***
+## GitHubアカウントの登録
+※既にGitHubアカウントを保持している場合は、アカウントの登録は必要ありません。
+
+1. GitHubアカウントを保持していない場合は、<u>**[こちら](https://github.co.jp/)**</u>のウェブサイトから、アカウントを登録して下さい。
+***
+## GitHub Desktop のインストール
+1. <u>**[こちら](https://desktop.github.com/)**</u>のウェブサイトより、サイト上部に表示される、**Download for Windows (64bit)** をクリックして、インストーラーをダウンロードして下さい。  
+
+1. ダウンロードしたファイル(**GitHubDesktopSetup.exe**)を実行し、インストーラーを起動して下さい。
+
+1. [Sign in to GitHub] をクリックして下さい。
+
+1. 登録したGitHubアカウントのメールアドレス(またはユーザ名)、パスワードを入力し、[Sign in] ボタンをクリックして下さい。
+
+1. 内容を確認し、[Continue] ボタンをクリックして下さい。
+
+1. [Finish] ボタンをクリックして下さい。
+
+1. 画面に Let's get started! と表示されていれば、GitHub Desktop のインストールは終わりです。次の説明に進んで下さい。
+***
+## GiganticMinecraft/Gigantic リポジトリのクローン作成
+1.  [Clone a repository from the Internet...] をクリックし、以下の内容を入力後、[Clone] ボタンをクリックして下さい。  
+   * Repository URL→【**https://github.com/GiganticMinecraft/Gigantic.git**】
+   * Local path　　→【**C:\GitHub\GiganticMinecraft\Gigantic**】  
+   ※カッコ【】は入力不要です。Local pathは上の例ではC:\GitHub\...を指定していますが、別のフォルダに変更しても構いません。
+
+1.エクスプローラを開いて、【**C:\GitHub\GiganticMinecraft\Gigantic**】にファイルが作成されている事を確認して下さい。
