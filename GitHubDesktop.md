@@ -1,3 +1,12 @@
+<!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:1 orderedList:0 -->
+
+- [GitHub Desktop の環境設定](#github-desktop-の環境設定)
+		- [前提条件(おことわり)](#前提条件おことわり)
+	- [GitHubアカウントの登録](#githubアカウントの登録)
+	- [GitHub Desktop のインストール](#github-desktop-のインストール)
+	- [GiganticMinecraft/Gigantic リポジトリのクローン作成](#giganticminecraftgigantic-リポジトリのクローン作成)
+
+<!-- /TOC -->
 # GitHub Desktop の環境設定
 このページではGitHubでリポジトリ管理を行う、GitHub Desktopのインストールと、Giganticリポジトリのクローン作成について説明します。
 ***
