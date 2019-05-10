@@ -26,8 +26,9 @@
 ***
 ## GiganticMinecraft/Gigantic リポジトリのクローン作成
 1.  [Clone a repository from the Internet...] をクリックし、以下の内容を入力後、[Clone] ボタンをクリックして下さい。  
-   * Repository URL→【**https://github.com/GiganticMinecraft/Gigantic.git**】
-   * Local path　　→【**C:\GitHub\GiganticMinecraft\Gigantic**】  
+   * `Repository URL  →【**https://github.com/GiganticMinecraft/Gigantic.git**】`
+   * `Local path  →【**C:\GitHub\GiganticMinecraft\Gigantic**】`  
+   
    ※カッコ【】は入力不要です。Local pathは上の例ではC:\GitHub\...を指定していますが、別のフォルダに変更しても構いません。
 
 1.エクスプローラを開いて、【**C:\GitHub\GiganticMinecraft\Gigantic**】にファイルが作成されている事を確認して下さい。
