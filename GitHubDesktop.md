@@ -14,16 +14,15 @@
 ![ダウンロードサイト](../wiki/images/GitHubDesktop_01.png)
 
 1. ダウンロードしたファイル(**GitHubDesktopSetup.exe**)を実行し、インストーラーを起動して下さい。
-![インストーラー実行](../wiki/images/GitHubDesktop_02.png)
 
 1. [Sign in to GitHub] をクリックして下さい。
-![Sign in to GitHub](../wiki/images/GitHubDesktop_03.png)
+![Sign in to GitHub](../wiki/images/GitHubDesktop_02.png)
 
 1. 登録したGitHubアカウントのメールアドレス(またはユーザ名)、パスワードを入力し、[Sign in] ボタンをクリックして下さい。
-![ログイン](../wiki/images/GitHubDesktop_04.png)
+![ログイン](../wiki/images/GitHubDesktop_03.png)
 
 1. 内容を確認し、[Continue] ボタンをクリックして下さい。
-![Continue](../wiki/images/GitHubDesktop_05.png)
+![Continue](../wiki/images/GitHubDesktop_04.png)
 
 1. [Finish] ボタンをクリックして下さい。
 ![Finish](../wiki/images/GitHubDesktop_05.png)
