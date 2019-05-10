@@ -4,7 +4,7 @@
 ***
 ## リンク
 1. **Github on Desktop のインストール**
-  1. Githubアカウントの作成
+   1. Githubアカウントの作成
   1. Github on Desktop のインストール
   1. Giganticリポジトリのクローン作成
 1. **XAMPP のインストール**
