@@ -11,7 +11,7 @@
 ***
 ## GitHub Desktop のインストール
 1. <u>**[こちら](https://desktop.github.com/)**</u>のウェブサイトより、サイト上部に表示される、**Download for Windows (64bit)** をクリックして、インストーラーをダウンロードして下さい。  
-![ダウンロードサイト](../images/GitHubDesktop_01.png)
+![ダウンロードサイト](../wiki/images/GitHubDesktop_01.png)
 1. ダウンロードしたファイル(**GitHubDesktopSetup.exe**)を実行し、インストーラーを起動して下さい。
 
 1. [Sign in to GitHub] をクリックして下さい。
