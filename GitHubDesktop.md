@@ -28,13 +28,15 @@
 ![Finish](../wiki/images/GitHubDesktop_05.png)
 
 1. 画面に Let's get started! と表示されていれば、GitHub Desktop のインストールは終わりです。次の説明に進んで下さい。
-![Let's get started!](../wiki/images/GitHubDesktop_05.png)
+![Let's get started!](../wiki/images/GitHubDesktop_06.png)
 ***
 ## GiganticMinecraft/Gigantic リポジトリのクローン作成
 1.  [Clone a repository from the Internet...] をクリックし、以下の内容を入力後、[Clone] ボタンをクリックして下さい。  
     * `Repository URL →【**https://github.com/GiganticMinecraft/Gigantic.git**】`
     * `Local path     →【**C:\GitHub\GiganticMinecraft\Gigantic**】`  
 
-   ※カッコ【】は入力不要です。Local pathは上の例ではC:\GitHub\...を指定していますが、別のフォルダに変更しても構いません。
+    ※カッコ【】は入力不要です。Local pathは上の例ではC:\GitHub\...を指定していますが、別のフォルダに変更しても構いません。
+    ![Clone a repository](../wiki/images/GitHubDesktop_09.png)
 
-1.エクスプローラを開いて、【**C:\GitHub\GiganticMinecraft\Gigantic**】にファイルが作成されている事を確認して下さい。
+1. エクスプローラを開いて、【**C:\GitHub\GiganticMinecraft\Gigantic**】にファイルが作成されている事を確認して下さい。
+![Clone a repository](../wiki/images/GitHubDesktop_10.png)
