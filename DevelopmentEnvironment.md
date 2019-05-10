@@ -3,22 +3,9 @@
 尚、環境構築の際、 **Windows 10 Home (64bit)** を使用して説明していきます。
 ***
 ## リンク
-1. **Github on Desktop のインストール**
-   1. Githubアカウントの作成
-  1. Github on Desktop のインストール
-  1. Giganticリポジトリのクローン作成
-1. **XAMPP のインストール**
-  1. XAMPPのインストール
-  1. giganticデータベースの作成
-1. **spigot.jarの作成と初期設定**
+1. **Github on Desktop のインストールとクローン作成**
+1. **XAMPP のインストールと起動**
+1. **spigot.jarの作成と起動**
 1. **IntelliJ IDEA のインストールとビルド**
-  1. IntelliJ IDEA のインストール
-  1. Giganticプラグインのインポート
-  1. Giganticプラグインのビルド
 1. **テストサーバーの起動**
-
-
-
-
-
 ***
